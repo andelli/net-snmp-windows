@@ -26,9 +26,8 @@ echo "=== [3/4] Configure build ==="
   --with-sys-location="Windows" \
   --without-perl-modules \
   --disable-embedded-perl \
-  --without-perl \
-  --enable-shared \
-  --disable-static \
+  --disable-shared \
+  --enable-static \
   --with-logfile=/var/log/snmpd.log \
   --with-persistent-directory=/var/net-snmp
 
